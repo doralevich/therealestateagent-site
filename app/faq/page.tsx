@@ -10,13 +10,11 @@ import { SITE_URL, breadcrumb, pageMeta } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "Frequently Asked Questions",
   description:
-    "CRM compatibility, setup time, security, cost, team configuration, and how The Real Estate Agent differs from a transaction coordinator.",
+    "CRM compatibility, security, team configuration, and how The Real Estate Agent differs from a transaction coordinator.",
   path: "/faq",
   keywords: [
     "real estate AI FAQ",
-    "real estate AI cost",
     "real estate AI CRM compatibility",
-    "AI agent setup time",
   ],
 });
 

@@ -76,8 +76,7 @@ export default function Home() {
                 A Dedicated AI Agent for Real Estate Professionals
               </h2>
               <p className="text-lg text-ink mt-4 max-w-3xl mx-auto">
-                Custom-configured for your CRM and pipeline. Trained in your voice. Running
-                from day one.
+                Custom-configured for your CRM and pipeline. Trained in your voice.
               </p>
             </div>
             <div className="grid md:grid-cols-3 gap-6">
@@ -199,10 +198,10 @@ export default function Home() {
           </div>
         </section>
 
-        {/* INVESTMENT */}
+        {/* GETTING STARTED */}
         <section id="pricing" className="grid-dark-section py-20">
           <div className="max-w-6xl mx-auto px-6 text-center">
-            <Label on="dark">Investment</Label>
+            <Label on="dark">Getting Started</Label>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6 leading-tight">
               Built for Agents Who Are Serious About Volume
             </h2>

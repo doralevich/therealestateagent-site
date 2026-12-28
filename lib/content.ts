@@ -116,10 +116,6 @@ export const FAQS = [
     a: "Yes. We configure the agent for team workflows: routing leads to the right agents, giving the team leader oversight visibility, and managing each agent's follow-up independently.",
   },
   {
-    q: "What does it cost?",
-    a: "It depends on your transaction volume, CRM, and team size. Book a discovery call and we will scope it with you.",
-  },
-  {
     q: "Is my client data secure?",
     a: "Your agent runs on its own private instance, not a shared pool. We use least-privilege access to your CRM wherever the platform supports it, and your data does not pass through systems we do not control.",
   },
