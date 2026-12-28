@@ -30,10 +30,10 @@ export const CAPABILITIES = [
 
 export const PROCESS = [
   {
-    phase: "15 min",
+    phase: "Setup",
     num: "01",
     title: "You Tell It Your Pipeline",
-    body: "Connect your CRM, describe your active transactions, and set the agent around your market, your communication style, and your client base. That is the questionnaire, and your agent is built from it and running in about fifteen minutes.",
+    body: "Connect your CRM, describe your active transactions, and set the agent around your market, your communication style, and your client base. We build your agent from it and run it through real scenarios before go-live.",
   },
   {
     phase: "Week 1",
@@ -97,7 +97,7 @@ export const TESTIMONIALS = [
 export const FAQS = [
   {
     q: "What CRMs does the Real Estate Agent connect to?",
-    a: "We connect to major real estate CRMs including Follow Up Boss, kvCORE, BoomTown, LionDesk, and others. We will confirm compatibility during your consultation and handle all integration work.",
+    a: "We connect to major real estate CRMs including Follow Up Boss, kvCORE, BoomTown, LionDesk, and others. We will confirm compatibility on your discovery call and handle all integration work.",
   },
   {
     q: "How is this different from a transaction coordinator?",
@@ -105,7 +105,7 @@ export const FAQS = [
   },
   {
     q: "How long does setup take?",
-    a: "About fifteen minutes. The questionnaire is the configuration: your CRM, your follow-up sequences, your communication style and your market. Your agent is built from it and running as soon as you connect the CRM. Hands-on onboarding and 30 days of training are available as an add-on, and come with every custom deployment.",
+    a: "It depends on the tools you connect and the work your agent takes on. We map out both with you first, including your CRM, your follow-up sequences, your communication style and your market. Then we build your agent and run it through real scenarios before go-live.",
   },
   {
     q: "Will it sound like me?",
@@ -117,7 +117,7 @@ export const FAQS = [
   },
   {
     q: "What does it cost?",
-    a: "There are two ways to start. You can build your agent yourself online and see the price before you pay anything. For a custom deployment scoped to your transaction volume, CRM, and team size, book a consultation and we will give you a precise number within 48 hours.",
+    a: "It depends on your transaction volume, CRM, and team size. Book a discovery call and we will scope it with you.",
   },
   {
     q: "Is my client data secure?",
