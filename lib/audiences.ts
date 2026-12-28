@@ -69,7 +69,7 @@ export const AUDIENCE_PAGES: Audience[] = [
     ],
     closing: {
       heading: "Run a Full Pipeline Without Hiring",
-      body: "Build your agent online in about fifteen minutes, or book a consultation and we will configure it around your CRM and your market.",
+      body: "Book a discovery call and we will configure it around your CRM and your market.",
     },
   },
   {
@@ -124,7 +124,7 @@ export const AUDIENCE_PAGES: Audience[] = [
     ],
     closing: {
       heading: "Give the Whole Team the Same Leverage",
-      body: "Book a consultation and we will scope the routing rules, per-agent configuration, and leader visibility around how your team already works.",
+      body: "Book a discovery call and we will scope the routing rules, per-agent configuration, and leader visibility around how your team already works.",
     },
   },
   {
@@ -234,7 +234,7 @@ export const AUDIENCE_PAGES: Audience[] = [
     ],
     closing: {
       heading: "Keep the Whole Portfolio Moving",
-      body: "Book a consultation and we will scope it around your door count, your software, and how your owners expect to be kept informed.",
+      body: "Book a discovery call and we will scope it around your door count, your software, and how your owners expect to be kept informed.",
     },
   },
 ];
