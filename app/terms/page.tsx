@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 //
 // Not reviewed by a lawyer, and governing law is asserted from the business address rather than
 // on advice. Have counsel read this before relying on it.
-const EFFECTIVE = "September 6, 2026";
+const EFFECTIVE = "December 28, 2026";
 
 const SECTIONS: LegalSection[] = [
   {
@@ -103,7 +103,7 @@ const SECTIONS: LegalSection[] = [
     blocks: [
       {
         kind: "prose",
-        text: `This site links out to Apollo Claw and to Cal.com for booking a call, and may link to other third parties. Those services are run by other people under their own terms and privacy policies, and we are not responsible for their content or their handling of your information.`,
+        text: `This site links out to Apollo Claw, where a call is booked on a calendar run by Cal.com, and may link to other third parties. Those services are run by other people under their own terms and privacy policies, and we are not responsible for their content or their handling of your information.`,
       },
     ],
   },
